@@ -1,0 +1,48 @@
+Type=Exe
+Reference=*\G{00020430-0000-0000-C000-000000000046}#2.0#0#..\..\..\..\WINDOWS\SYSTEM32\STDOLE2.TLB#OLE Automation
+Object={F9043C88-F6F2-101A-A3C9-08002B2F49FB}#1.2#0; Comdlg32.ocx
+Object={3B7C8863-D78F-101B-B9B5-04021C009402}#1.2#0; Richtx32.ocx
+Form=SE_Cycles.frm
+Module=declares; declares.bas
+Form=frmHelpFiles.frm
+Form=frmNatalPos.frm
+Module=Module0; Module0.bas
+Module=Module91; Module91.bas
+Startup="SE_Cycles"
+IconForm="SE_Cycles"
+HelpFile=""
+ExeName32="SE_Cycles.exe"
+Name="vb5projectSE_Cycles"
+Title="SE_Cycles"
+VersionCompanyName="AstroWin"
+MajorVer=5
+MinorVer=54
+RevisionVer=0
+Command32 = ""
+HelpContextID = "0"
+CompatibleMode = "0"
+AutoIncrementVer = 0
+ServerSupportFiles = 0
+CompilationType = 0
+OptimizationType = 0
+FavorPentiumPro(tm) = 0
+CodeViewDebugInfo = 0
+NoAliasing = 0
+BoundsCheck = 0
+OverflowCheck = -1
+FlPointCheck = 0
+FDIVCheck = 0
+UnroundedFP = 0
+StartMode = 0
+Unattended = 0
+Retained = 0
+ThreadPerObject = 0
+MaxNumberOfThreads = 1
+
+[MS Transaction Server]
+AutoRefresh = 1
+
+[VB Decompiler]
+Build = 26.3.9599.33394
+Date = 04/06/2026
+
